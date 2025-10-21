@@ -1,0 +1,19 @@
+# Alacritty Config File
+# Created by Will
+
+
+[window]
+
+padding.x = 10
+padding.y = 10
+
+
+[font]
+
+normal.family = "Iosevka Term"
+bold.family = "Iosevka Term"
+italic.family = "Iosevka Term"
+bold_italic.family = "Iosevka Term"
+
+size = 25.0
+
